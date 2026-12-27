@@ -635,6 +635,28 @@ main#main-content>.lead{max-width:850px;font-size:15px;line-height:1.55;margin:1
  .product-detail[open]{width:100%;margin:7px 0 12px}
  .product-detail-content{padding:2px 9px 10px}
 }
+
+/* Stronger, distinctive product-title hierarchy */
+.product-detail{border-color:#c8d9e2;background:linear-gradient(145deg,#ffffff 0%,#f2f8fb 100%);box-shadow:0 3px 12px rgba(24,57,76,.07);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.product-detail>summary{position:relative;border-left:4px solid #168b86;background:linear-gradient(115deg,rgba(18,139,134,.08),rgba(51,111,177,.045) 72%,#fff)}
+.product-detail>summary strong{font-size:16px;line-height:1.32;font-weight:850;letter-spacing:-.25px;color:#164e63;text-wrap:pretty}
+.product-detail .tag{color:#126b69;background:#dff4ef;border:1px solid #b8e5d9;border-radius:999px;font-weight:850}
+.product-open-label{font-size:10px;color:#1769a0}
+.product-detail[open]{border-color:#168b86;box-shadow:0 8px 24px rgba(19,91,105,.12)}
+.product-detail[open]>summary{border-left:5px solid #168b86;background:linear-gradient(100deg,#e5f5f0,#eaf2fb)}
+.product-detail[open]>summary strong{font-size:clamp(19px,2.3vw,25px);color:#123f59;line-height:1.25;font-weight:900;letter-spacing:-.45px}
+.product-detail-content>.product>h2{font-size:clamp(23px,2.8vw,31px)!important;line-height:1.18!important;font-weight:900!important;letter-spacing:-.55px;color:#123f59!important;padding:0 0 12px;border-bottom:3px solid #cce9e3;position:relative}
+.product-detail-content>.product>h2:after{content:"";display:block;width:68px;height:4px;background:linear-gradient(90deg,#15988b,#4386c6);border-radius:8px;position:absolute;bottom:-3px;left:0}
+.product-detail-content>.product>.tag{display:inline-block;margin:2px 0 9px;padding:5px 10px;border-radius:999px;background:#e5efff;color:#245b91;font-size:10px;font-weight:900;letter-spacing:.8px}
+@media(hover:hover){
+ .product-detail:not([open]):hover{transform:translateY(-3px);border-color:#55aaa2;box-shadow:0 8px 20px rgba(24,85,100,.13)}
+}
+@media(max-width:600px){
+ .product-detail>summary strong{font-size:15px;line-height:1.3}
+ .product-detail[open]>summary strong{font-size:19px}
+ .product-detail-content>.product>h2{font-size:24px!important;line-height:1.2!important}
+}
+
 </style>
 <script id="global-picks-details-navigation">
 document.addEventListener('click',function(event){
