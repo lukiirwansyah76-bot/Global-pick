@@ -668,6 +668,48 @@ main#main-content>.lead{max-width:850px;font-size:15px;line-height:1.55;margin:1
  .product-detail-content>.product>h2{font-size:24px!important;line-height:1.2!important}
 }
 
+
+/* Readability-first typography, especially on phones */
+body{font-size:17px;line-height:1.72}
+main#main-content{font-size:17px}
+main#main-content p,main#main-content li{font-size:16.5px;line-height:1.7}
+main#main-content h1{font-size:clamp(34px,6vw,58px);line-height:1.12}
+main#main-content h2{font-size:clamp(24px,3.4vw,32px);line-height:1.25}
+main#main-content h3{font-size:20px;line-height:1.35}
+.jump-panel.category-tiles a{font-size:14px;line-height:1.4}
+.jump-panel.category-tiles span{font-size:11px}
+.product-detail>summary{gap:9px;padding:13px}
+.product-detail>summary strong{font-size:17px;line-height:1.4;letter-spacing:0}
+.product-detail .tag{font-size:11px;line-height:1.35}
+.product-open-label{font-size:11px;line-height:1.35}
+.product-detail-content>.product p,.product-detail-content>.product li{font-size:16.5px;line-height:1.7}
+.product-detail-content>.product>h2{font-size:clamp(24px,3.2vw,32px)!important}
+.product-detail-content>.product>h3{font-size:20px!important}
+@media(max-width:600px){
+ body{font-size:16.5px;line-height:1.7}
+ main#main-content{padding-left:0;padding-right:0}
+ main#main-content p,main#main-content li{font-size:16px;line-height:1.68}
+ main#main-content h1{font-size:clamp(32px,9vw,42px)}
+ main#main-content h2{font-size:25px}
+ main#main-content h3{font-size:19px}
+ .jump-panel.category-tiles a{font-size:14px;min-height:72px;padding:11px}
+ .jump-panel.category-tiles span{font-size:10.5px}
+ .product-detail>summary{min-height:126px;padding:11px}
+ .product-detail>summary strong{font-size:16px;line-height:1.4}
+ .product-detail .tag{font-size:10.5px}
+ .product-open-label{font-size:10.5px}
+ .product-detail-content{padding:4px 10px 12px}
+ .product-detail-content>.product p,.product-detail-content>.product li{font-size:16px;line-height:1.7}
+ .product-detail-content>.product>h2{font-size:25px!important}
+ .product-detail-content>.product>h3{font-size:19px!important}
+}
+@media(max-width:380px){
+ .product-detail{width:100%;margin:0 0 9px}
+ .product-detail>summary{min-height:0}
+ .product-detail>summary strong{font-size:17px}
+ .jump-panel.category-tiles a{font-size:14px}
+}
+
 </style>
 <script id="global-picks-details-navigation">
 document.addEventListener('click',function(event){
