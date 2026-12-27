@@ -636,6 +636,17 @@ main#main-content>.lead{max-width:850px;font-size:15px;line-height:1.55;margin:1
  .product-detail-content{padding:2px 9px 10px}
 }
 
+/* Responsive product cards: fill each row evenly */
+.product-detail{box-sizing:border-box;width:calc(20% - 4px);margin:0 0 9px 0}
+.product-detail[open]{display:block;width:100%;margin:8px 0 14px}
+@media(max-width:900px){
+ .product-detail{width:calc(33.333% - 4px);margin:0 0 9px 0}
+ .product-detail[open]{width:100%;margin:8px 0 14px}
+}
+@media(max-width:600px){
+ .product-detail{width:calc(50% - 4px);margin:0 0 8px 0}
+ .product-detail[open]{width:100%;margin:7px 0 12px}
+}
 /* Stronger, distinctive product-title hierarchy */
 .product-detail{border-color:#c8d9e2;background:linear-gradient(145deg,#ffffff 0%,#f2f8fb 100%);box-shadow:0 3px 12px rgba(24,57,76,.07);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
 .product-detail>summary{position:relative;border-left:4px solid #168b86;background:linear-gradient(115deg,rgba(18,139,134,.08),rgba(51,111,177,.045) 72%,#fff)}
